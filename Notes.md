@@ -6,5 +6,5 @@
 ### tvOS Development
 [How to pair an Apple TV with a Mac](https://support.apple.com/en-us/101262)
 
-Readme:
+Readme:\
 [How to link to images in the repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes#relative-links-and-image-paths-in-readme-files)
